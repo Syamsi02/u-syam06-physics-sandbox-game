@@ -1,0 +1,129 @@
+/* TUMBLEYARD — page chrome: top bar, goal line, toolbar. The game itself is canvas. */
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #1d3557;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #f1faee;
+}
+
+#topbar {
+  height: 52px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 14px;
+  background: #1d3557;
+  box-sizing: border-box;
+}
+
+.brand {
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+#scenarios {
+  display: flex;
+  gap: 8px;
+  flex: 1;
+}
+
+.scen {
+  background: #457b9d;
+  color: #f1faee;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.scen:hover { background: #5a93b5; }
+.scen.active { background: #e4572e; }
+
+.hud {
+  display: flex;
+  gap: 14px;
+  font-weight: 700;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+#goal-line {
+  margin: 0;
+  padding: 6px 14px;
+  background: #457b9d;
+  font-size: 14px;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  touch-action: none;
+  cursor: crosshair;
+  background: #a8dcf0;
+}
+
+#toolbar {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 10px;
+  background: #1d3557;
+  box-sizing: border-box;
+  overflow-x: auto;
+}
+
+.tool {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 64px;
+  background: #457b9d;
+  color: #f1faee;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  padding: 5px 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.tool:hover { background: #5a93b5; }
+.tool.active { border-color: #ffd23f; background: #e4572e; }
+
+.tool .ico { font-size: 19px; line-height: 1.1; }
+.tool .nm { line-height: 1.1; }
+
+.controls {
+  display: flex;
+  gap: 6px;
+  margin-left: auto;
+}
+
+.ctl {
+  background: #f1faee;
+  color: #1d3557;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 11px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.ctl:hover { background: #ffd23f; }
+
+#help {
+  margin: 0;
+  padding: 4px 14px;
+  background: #14263e;
+  color: #a8c5d6;
+  font-size: 12px;
+}

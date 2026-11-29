@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TUMBLEYARD — build it, break it, fly it</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand">🧱 TUMBLEYARD</div>
+  <nav id="scenarios" aria-label="Scenarios"></nav>
+  <div class="hud">
+    <span id="score" title="Score">★ 0</span>
+    <span id="goals" title="Goal status">Goal open</span>
+  </div>
+</header>
+<p id="goal-line" role="status">Build a tower tall enough to touch the star.</p>
+<canvas id="game" aria-label="TUMBLEYARD: a physics sandbox. Pick a part below, click to place it, press Play, and watch it tumble."></canvas>
+<footer id="toolbar" aria-label="Build toolbar"></footer>
+<p id="help">Click a part, then click the yard to place it · drag parts to move them · R rotates · Space runs / pauses · 1–0 pick tools · G gravity · W wind · C clear</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
